@@ -2,5 +2,6 @@
 
 == TODO:
 * Add Social Transaction
-
+* https://github.com/cockroachdb/cockroach[Cockroachdb] support
+ 
 
