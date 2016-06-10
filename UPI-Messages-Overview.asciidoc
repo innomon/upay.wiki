@@ -1,0 +1,10 @@
+= UPI Messages Overview
+
+See Section 4, page  51, UNIFIED PAYMENT INTERFACE – VERSION 1.0
+
+.Message Types
+* Ack
+* ReqPay
+* RespPay
+* ReqAuthDetails
+* RespAuthDetails
